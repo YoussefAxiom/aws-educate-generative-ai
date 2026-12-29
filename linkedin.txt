@@ -1,0 +1,3 @@
+العنوان: Generative AI fundamentals as runnable Python: tokens, prompts and retrieval
+الوصف: A small library that tokenizes text, builds a structured prompt and ranks context passages by similarity, with unit tests.
+المهارات: Generative AI, Prompt Engineering, Python, NLP Basics
